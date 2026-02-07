@@ -1,0 +1,44 @@
+# ======================
+# Node
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======================
+# Build
+# ======================
+dist/
+build/
+out/
+
+# ======================
+# Playwright
+# ======================
+playwright-report/
+test-results/
+.blob-report/
+
+# ======================
+# Env / Auth
+# ======================
+.env
+.env.*
+storage.json
+downloadAudio.json
+
+# ======================
+# Audio / Generated files
+# ======================
+src/audio/output.mp3
+src/audio/file/*.mp3
+
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
