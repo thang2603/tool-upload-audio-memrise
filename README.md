@@ -118,13 +118,13 @@ storage.json
 ### Download audio
 
 ```bash
-npm run download
+npx ts-node src/audio/download-audio.ts
 ```
 
 ### Upload audio to Memrise
 
 ```bash
-npm run upload
+npx ts-node src/upload.ts
 ```
 
 ---
